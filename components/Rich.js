@@ -19,6 +19,7 @@ export function Body({ blocks }) {
     if (b.h3) return <h3 key={i}>{b.h3}</h3>
     if (b.ul) return <ul key={i}>{b.ul.map((x, j) => <li key={j}>{rich(x)}</li>)}</ul>
     if (b.ol) return <ol key={i}>{b.ol.map((x, j) => <li key={j}>{rich(x)}</li>)}</ol>
+    if (b.table) return <div className="table-wrap" key={i}><table className="info-table"><thead><tr>{b.table.head.map((h, j) => <th key={j} scope="col">{h}</th>)}</tr></thead><tbody>{b.table.rows.map((r, j) => <tr key={j}>{r.map((c, k) => k === 0 ? <th key={k} scope="row">{rich(c)}</th> : <td key={k}>{rich(c)}</td>)}</tr>)}</tbody></table></div>
     return null
   })
 }
