@@ -113,7 +113,7 @@ export const countryFaq = (name) => [
 ['Can a divorced person arrange an online Nikah?','The previous marriage’s termination and present eligibility should be reviewed first. Provide the relevant divorce, dissolution or death record before fixing arrangements.'],
 ['Will Pakistani documents automatically work in another country?','No. Translation, authentication, attestation or further evidence may be required depending on the embassy, immigration authority or civil registry that will receive them.'],
 ['Can you guarantee immigration or visa acceptance?','No. We can help organise the Pakistan-side marriage documentation and identify questions for the receiving authority, but immigration and visa decisions remain with the relevant authority.'],
-['Which lawyers handle these matters?','Karachi coordination may involve Shankar Lal Kataria, Mohsin Ali Mirani, Zaheer Ashraf Qazi and Sobia Mohsin as relevant. Islamabad and Rawalpindi matters are coordinated through Kashif Mumtaz, Advocate High Court, and Lahore matters through Junaid Kahloon, Advocate High Court.'],
+['Which lawyers handle these matters?','Karachi coordination may involve Mohsin Ali Shah, Consulting Lawyer; Chairman, Qanoon Group. Islamabad and Rawalpindi matters are coordinated through Kashif Mumtaz, Advocate High Court, and Lahore matters through Junaid Kahloon, Advocate High Court.'],
 ['How long does the process take?','Timing depends on document readiness, participation arrangements, registration steps and any attestation or courier work. A case-specific estimate is more reliable after the initial review.'],
 [`How do we start an Online Nikah matter from ${name}?`, 'Send both parties’ countries and cities, nationality, marital status, proposed date and intended document use. The team can then identify the initial documents and next practical step.']
 ]
@@ -136,7 +136,7 @@ export const pakistanFaq = [
 ['Can a divorced person arrange an online Nikah?','Yes, subject to current eligibility. The relevant divorce or dissolution record should be reviewed before arrangements are confirmed.'],
 ['Will the documents automatically be accepted abroad?','No. Foreign acceptance depends on the receiving authority and may require translation, attestation, authentication or further evidence.'],
 ['Which Karachi offices can handle consultation?', 'Karachi consultation can be coordinated through the DHA Phase 7 and Gulistan-e-Jauhar offices. The correct legal or registration forum is assessed separately from the consultation location.'],
-['Which lawyers handle Online Nikah matters?', 'Karachi coordination may involve Shankar Lal Kataria, Mohsin Ali Mirani, Zaheer Ashraf Qazi and Sobia Mohsin as relevant. Islamabad and Rawalpindi matters are coordinated through Kashif Mumtaz, Advocate High Court, and Lahore matters through Junaid Kahloon, Advocate High Court.'],
+['Which lawyers handle Online Nikah matters?', 'Karachi coordination may involve Mohsin Ali Shah, Consulting Lawyer; Chairman, Qanoon Group. Islamabad and Rawalpindi matters are coordinated through Kashif Mumtaz, Advocate High Court, and Lahore matters through Junaid Kahloon, Advocate High Court.'],
 ['How long does the process take?','Timing depends on document readiness, participation arrangements, registration work and any later attestation or courier requirements.'],
 ['How do we start?', 'Send both parties’ locations, nationality, marital status, preferred date and document needs through WhatsApp so the team can identify the initial checklist and next step.']
 ]
