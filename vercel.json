@@ -241,8 +241,128 @@
       "statusCode": 301
     },
     {
-      "source": "/index.php/:path*",
-      "destination": "/:path*",
+      "source": "/court-marriage-procedure-best-lawyers-attorneys-karachi/",
+      "destination": "/pakistan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/court-marriage-procedure-best-lawyers-attorneys-karachi",
+      "destination": "/pakistan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/online-nikah-and-nikah-nama-registration-made-easy-by-our-leading-law-firm-in-pakistan/",
+      "destination": "/pakistan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/online-nikah-and-nikah-nama-registration-made-easy-by-our-leading-law-firm-in-pakistan",
+      "destination": "/pakistan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.php/online-marriage-in-islamabad-peshawar-lahore-rawalpindi-karachi-rahimyar-khan/",
+      "destination": "/pakistan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.php/online-marriage-in-islamabad-peshawar-lahore-rawalpindi-karachi-rahimyar-khan",
+      "destination": "/pakistan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.php/online-nikah-services-in-islamabad-karachi-rahimyar-khan-lahore-peshawar-rawalpindi/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.php/online-nikah-services-in-islamabad-karachi-rahimyar-khan-lahore-peshawar-rawalpindi",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.php/about-us/",
+      "destination": "/about-us/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.php/about-us",
+      "destination": "/about-us/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.php/contact-us/",
+      "destination": "/contact-us/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.php/contact-us",
+      "destination": "/contact-us/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/online-nikah/",
+      "destination": "/blogs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/online-nikah",
+      "destination": "/blogs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/online-marriage/",
+      "destination": "/blogs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/online-marriage",
+      "destination": "/blogs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/court-marriage/",
+      "destination": "/blogs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/court-marriage",
+      "destination": "/blogs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/uncategorized/",
+      "destination": "/blogs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/uncategorized",
+      "destination": "/blogs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/author/taxocrategmail-com/page/2/",
+      "destination": "/blogs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/author/taxocrategmail-com/page/2",
+      "destination": "/blogs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/author/taxocrategmail-com/",
+      "destination": "/blogs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/author/taxocrategmail-com",
+      "destination": "/blogs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.php/:path*/",
+      "destination": "/:path*/",
       "statusCode": 301
     },
     {
@@ -263,6 +383,11 @@
     {
       "source": "/category-sitemap.xml",
       "destination": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.php/:path*",
+      "destination": "/:path*",
       "statusCode": 301
     }
   ]
