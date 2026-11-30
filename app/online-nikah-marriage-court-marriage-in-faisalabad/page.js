@@ -52,7 +52,7 @@ const c = {
     ['What is the marriage age in Faisalabad?', 'Eighteen for both parties under Punjab’s 2026 law.'],
     ['Can my fiancé in Spain be represented at the Nikah?', 'Yes, through a vakil appointed by a written authority signed in Spain and apostilled or attested.'],
     ['How do I know the registrar is licensed?', 'Ask which Union Council issued the licence. We check this before the ceremony.'],
-    ['How do we contact you?', 'WhatsApp 0333-1127830 with your area in Faisalabad and what you need. We reply with the steps and our fees in writing.'],
+    ['How do we contact you?', 'WhatsApp 0333-1127835 with your area in Faisalabad and what you need. We reply with the steps and our fees in writing.'],
   ],
 }
 

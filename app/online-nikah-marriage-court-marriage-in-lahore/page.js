@@ -52,7 +52,7 @@ const c = {
     ['Can I marry in Lahore while living in the UK?', 'Yes, through a vakil appointed in writing, if you cannot attend. The authority signed in the UK normally needs notarising and an apostille or attestation. We draft it and explain the signing.'],
     ['Is court marriage in Lahore performed by a judge?', 'No. It is a Nikah with affidavits of free consent prepared by a lawyer, followed by Union Council registration.'],
     ['How do we get a NADRA marriage certificate in Lahore?', 'Once the Union Council records the Nikah, its secretary can enter it in NADRA’s system, and the certificate is issued through the council.'],
-    ['Who handles Lahore matters?', 'Lahore matters are coordinated through Junaid Kahloon, Advocate High Court. Contact is on WhatsApp 0333-1127830.'],
+    ['Who handles Lahore matters?', 'Lahore matters are coordinated through Junaid Kahloon, Advocate High Court. Contact is on WhatsApp 0333-1127835.'],
   ],
 }
 

@@ -52,7 +52,7 @@ const c = {
     ['I am a British citizen. Can my Nikah be registered in Rawalpindi?', 'Yes. A foreign national can marry in Pakistan with a passport as identity. If you cannot attend, a vakil authority signed and apostilled in the UK is the usual route.'],
     ['Does a Pakistani Nikah count as a UK marriage?', 'That is a matter of UK law, decided by UK authorities. We prepare the Pakistani documents accurately but do not advise on UK recognition.'],
     ['Where is the NADRA certificate issued?', 'Through the Union Council that recorded the Nikah, once it has entered the marriage in NADRA’s system.'],
-    ['Who coordinates Rawalpindi matters?', 'Kashif Mumtaz, Advocate High Court. Message us on WhatsApp 0333-1127830.'],
+    ['Who coordinates Rawalpindi matters?', 'Kashif Mumtaz, Advocate High Court. Message us on WhatsApp 0333-1127831.'],
   ],
 }
 

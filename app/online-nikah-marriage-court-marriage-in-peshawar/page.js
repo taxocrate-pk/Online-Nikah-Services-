@@ -50,7 +50,7 @@ const c = {
     ['My brother is in Riyadh. Can his Nikah be held in Peshawar?', 'Yes, if he appoints a vakil by a written authority attested by the Pakistani mission in Saudi Arabia. We draft it for him.'],
     ['Can I get a NADRA marriage certificate in Khyber Pakhtunkhwa?', 'Yes. Once the council records the Nikah and enters it in NADRA’s system, the certificate can be issued through it.'],
     ['Is court marriage recognised in Peshawar?', 'A court marriage is a Nikah with affidavits of consent, registered like any other Nikah under the 1961 Ordinance.'],
-    ['How do we start?', 'Send a WhatsApp message to 0333-1127830 with the city, where each of you lives and what you need. We reply with the steps and our fees in writing.'],
+    ['How do we start?', 'Send a WhatsApp message to 0333-1127835 with the city, where each of you lives and what you need. We reply with the steps and our fees in writing.'],
   ],
 }
 

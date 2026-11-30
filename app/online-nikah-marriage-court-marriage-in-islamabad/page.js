@@ -51,7 +51,7 @@ const c = {
     ['Can we hold the Nikah in Rawalpindi and still live in Islamabad?', 'Yes, but the record will then be with a Punjab Union Council. That affects where you later apply for certificates.'],
     ['My fiancée is in Australia. Can we marry in Islamabad?', 'Yes, if she appoints a vakil by a written authority signed and attested in Australia. We prepare the draft and explain each formality.'],
     ['Is a court marriage in Islamabad a separate legal category?', 'No. It is a Nikah supported by affidavits of free consent and registered in the usual way.'],
-    ['How do I start?', 'Message us on WhatsApp 0333-1127830 with where each of you lives and what you need the papers for. We reply with the steps and our fees in writing.'],
+    ['How do I start?', 'Message us on WhatsApp 0333-1127836 with where each of you lives and what you need the papers for. We reply with the steps and our fees in writing.'],
   ],
 }
 

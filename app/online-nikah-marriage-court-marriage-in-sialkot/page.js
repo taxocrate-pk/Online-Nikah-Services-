@@ -50,7 +50,7 @@ const c = {
     ['Does Pakistan use the apostille?', 'Yes. Pakistan joined the Hague Apostille Convention, so many countries now accept an apostille. Some still require embassy legalisation.'],
     ['What is the marriage age in Sialkot?', 'Eighteen for both parties under Punjab’s 2026 law.'],
     ['I was divorced in Italy. Can I remarry in Sialkot?', 'The foreign divorce and its effect in Pakistan need to be checked first. Send us the decree and we will explain the next step.'],
-    ['How do we reach you?', 'WhatsApp 0333-1127830 with your country of residence and what you need the papers for.'],
+    ['How do we reach you?', 'WhatsApp 0333-1127835 with your country of residence and what you need the papers for.'],
   ],
 }
 

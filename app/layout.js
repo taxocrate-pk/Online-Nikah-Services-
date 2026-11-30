@@ -35,7 +35,7 @@ export function headingCase(text='') {
 }
 
 export const siteConfig = {
-  phone: '+92 333 1127830', whatsapp: 'https://wa.me/923331127830',
+  phone: '+92 333 1127835', whatsapp: 'https://wa.me/923331127835',
   }
 
 export function jsonLd(data) { return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} /> }

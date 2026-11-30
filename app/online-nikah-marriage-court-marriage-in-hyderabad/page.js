@@ -50,7 +50,7 @@ const c = {
     ['Does the Muslim Family Laws Ordinance apply to Hindu marriages?', 'No. Hindu marriages in Sindh are registered under the Sindh Hindu Marriage Act 2016, as amended.'],
     ['Can my husband-to-be in the US be represented?', 'Yes, through a vakil appointed by a written authority signed in the US and apostilled or attested.'],
     ['Can we get a NADRA certificate after the Nikah?', 'Yes, once the council has entered the marriage in NADRA’s system.'],
-    ['How do we get in touch?', 'WhatsApp 0333-1127830. Tell us where each of you lives and what the documents are for.'],
+    ['How do we get in touch?', 'WhatsApp 0333-1127835. Tell us where each of you lives and what the documents are for.'],
   ],
 }
 

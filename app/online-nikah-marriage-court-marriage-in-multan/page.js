@@ -51,7 +51,7 @@ const c = {
     ['What is the minimum marriage age in Multan?', 'Eighteen for both parties under Punjab’s 2026 law.'],
     ['Who registers the Nikah in Multan?', 'The Nikah Registrar licensed by the local Union Council, who lodges the form with that council.'],
     ['Can a relative in Kuwait act through a vakil?', 'Yes, by signing a written authority attested by the Pakistani mission in Kuwait.'],
-    ['How do we start?', 'WhatsApp 0333-1127830 with where each party lives and what you need. We reply with the steps and our fees in writing.'],
+    ['How do we start?', 'WhatsApp 0333-1127835 with where each party lives and what you need. We reply with the steps and our fees in writing.'],
   ],
 }
 

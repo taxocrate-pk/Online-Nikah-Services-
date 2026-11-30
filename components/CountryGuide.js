@@ -48,7 +48,7 @@ export function CountryGuide({ p }) {
     serviceType: ['Online Nikah', 'Proxy Nikah through power of attorney', 'Nikah registration assistance'],
     areaServed: { '@type': 'Country', name: p.name },
     provider: { '@id': `${SITE}/#organization` },
-    availableChannel: { '@type': 'ServiceChannel', serviceUrl: 'https://wa.me/923331127830' },
+    availableChannel: { '@type': 'ServiceChannel', serviceUrl: 'https://wa.me/923331127835' },
   }
   const webpage = {
     '@context': 'https://schema.org',

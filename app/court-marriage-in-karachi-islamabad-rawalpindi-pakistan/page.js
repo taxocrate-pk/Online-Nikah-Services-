@@ -13,7 +13,7 @@ const faq = [
   ['Who registers a court marriage?', 'A licensed Nikah Registrar, who lodges the Nikah Nama with the local council: a Union Committee or Union Council in Karachi, an ICT Union Council in Islamabad, a Punjab Union Council in Rawalpindi.'],
   ['Do we need to appear before a judge?', 'No. Affidavits are attested by an oath commissioner, often at the district courts, but no judge solemnises the marriage.'],
   ['Can one of us be abroad?', 'Yes, through a vakil appointed by a written authority that is attested or apostilled where it is signed.'],
-  ['Who coordinates matters in these cities?', 'All three cities are served online, with documents reviewed on WhatsApp. Islamabad and Rawalpindi matters are coordinated through Kashif Mumtaz, Advocate High Court. All enquiries go to WhatsApp 0333-1127830.'],
+  ['Who coordinates matters in these cities?', 'All three cities are served online, with documents reviewed on WhatsApp. Islamabad and Rawalpindi matters are coordinated through Kashif Mumtaz, Advocate High Court. All enquiries go to WhatsApp 0333-1127835.'],
 ]
 
 const s = [

@@ -49,7 +49,7 @@ const c = {
     ['Does a second marriage need permission?', 'Yes. A man with a living wife needs written permission from the Arbitration Council under section 6 of the 1961 Ordinance.'],
     ['Can my husband in Greece be represented at the Nikah?', 'Yes, through a vakil authority signed in Greece and authenticated by the consulate or apostille.'],
     ['What is the minimum age in Gujranwala?', 'Eighteen for both parties under Punjab’s 2026 law.'],
-    ['How do we begin?', 'Send a WhatsApp message to 0333-1127830 with a short outline. We reply with the steps and our fees in writing.'],
+    ['How do we begin?', 'Send a WhatsApp message to 0333-1127835 with a short outline. We reply with the steps and our fees in writing.'],
   ],
 }
 

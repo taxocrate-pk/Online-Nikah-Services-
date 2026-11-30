@@ -50,7 +50,7 @@ const c = {
     ['Can most of the preparation be done remotely?', 'Yes. Documents, drafts and planning can be handled on WhatsApp. The Nikah and the registrar’s entry happen in person.'],
     ['Can a spouse in Oman be represented at a Quetta Nikah?', 'Yes, through a vakil appointed by a written authority attested by the Pakistani mission in Oman.'],
     ['Will we receive a NADRA certificate?', 'It can be issued once the council has entered the marriage in NADRA’s system.'],
-    ['How are fees agreed?', 'We confirm our fees in writing on WhatsApp 0333-1127830 before starting. Official charges are separate.'],
+    ['How are fees agreed?', 'We confirm our fees in writing on WhatsApp 0333-1127835 before starting. Official charges are separate.'],
   ],
 }
 

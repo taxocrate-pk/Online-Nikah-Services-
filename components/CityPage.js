@@ -13,7 +13,10 @@ export function CityPage({ c }) {
   const city = cityByKey[c.key]
   const path = cityPath(c.key)
   const h1 = `Online Nikah and Court Marriage in ${city.name}`
-  const wa = whatsappLink(`Hello, I would like to ask about online Nikah or court marriage in ${city.name}.`)
+  // City pages (owner, 30 Nov 2026): Islamabad uses 0333-1127836, Rawalpindi 0333-1127831.
+  const cityWa = c.key === 'islamabad' ? '923331127836' : c.key === 'rawalpindi' ? '923331127831' : '923331127835'
+  const waMsg = `Hello, I would like to ask about online Nikah or court marriage in ${city.name}.`
+  const wa = cityWa === '923331127835' ? whatsappLink(waMsg) : `https://wa.me/${cityWa}?text=${encodeURIComponent(waMsg)}`
   const service = {
     '@context': 'https://schema.org',
     '@type': 'LegalService',
@@ -24,7 +27,7 @@ export function CityPage({ c }) {
     serviceType: ['Online Nikah', 'Court marriage', 'Nikah registration assistance'],
     areaServed: { '@type': 'City', name: city.name, containedInPlace: { '@type': 'AdministrativeArea', name: `${city.province}, Pakistan` } },
     provider: { '@id': `${SITE}/#organization` },
-    availableChannel: { '@type': 'ServiceChannel', serviceUrl: 'https://wa.me/923331127830' },
+    availableChannel: { '@type': 'ServiceChannel', serviceUrl: `https://wa.me/${cityWa}` },
   }
   return <Layout><main>
     <nav className="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">›</span><a href="/pakistan/">Pakistan</a><span aria-hidden="true">›</span><span>{city.name}</span></nav>
