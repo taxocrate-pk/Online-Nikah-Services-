@@ -2,6 +2,7 @@ import { CityPage, cityMetadata } from '../../components/CityPage'
 
 const c = {
   key: 'karachi',
+  showPageGuide: true,
   opening: {
   "title": "Online Nikah Services in Karachi",
   "h2": "Online Nikah in Karachi: Registration Planning Before You Book",
