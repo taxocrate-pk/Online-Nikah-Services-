@@ -63,4 +63,17 @@ const c = {
 }
 
 export const metadata = cityMetadata({ key: c.key, title: 'Online Nikah Services in Karachi | Nikah Khawan & Registration', description: c.description })
-export default function Page() { return <CityPage c={c} /> }
+const contrastCss = `
+/* This stylesheet is mounted only on the Karachi route. */
+main .intro-band .prose p { color: #e9f0eb; }
+main .eyebrow { color: #785524; }
+main .intro-band .eyebrow,
+main .cta-band .eyebrow { color: #e0bf78; }
+main .city-section .section-lead { color: #5d6963; }
+.footer .brand > span { color: #e9f0eb; }
+a.mobile-action { color: #0d2e28; }
+`
+
+export default function Page() {
+  return <><style>{contrastCss}</style><CityPage c={c} /></>
+}
