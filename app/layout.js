@@ -40,7 +40,7 @@ export const siteConfig = {
 
 export function jsonLd(data) { return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} /> }
 
-export const organisationSchema = { '@context': 'https://schema.org', '@type': 'Organization', '@id':'https://www.onlinenikahservices.com/#organization', name: 'Online Nikah Services', url: 'https://www.onlinenikahservices.com', description: 'Online Nikah guidance, document review and Pakistan-based registration assistance.' }
+export const organisationSchema = { '@context': 'https://schema.org', '@type': 'Organization', '@id':'https://www.onlinenikahservices.com/#organization', name: 'Online Nikah Services', url: 'https://www.onlinenikahservices.com', logo: { '@type':'ImageObject', url:'https://www.onlinenikahservices.com/nikah-logo.png', width:160, height:142 }, telephone:siteConfig.phone, areaServed:['Pakistan','United Kingdom','United States','Canada','United Arab Emirates','Saudi Arabia','Qatar'], description: 'Online Nikah guidance, document review and Pakistan-based registration assistance.' }
 
 export const websiteSchema = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Online Nikah Services', url: 'https://www.onlinenikahservices.com' }
 
@@ -53,9 +53,8 @@ export const services = [['Online Nikah ceremony','/our-services/'], ['Document 
 export function breadcrumbSchema(items) { return { '@context':'https://schema.org', '@type':'BreadcrumbList', itemListElement: items.map((item, index) => ({ '@type':'ListItem', position:index+1, name:item[0], item:`https://www.onlinenikahservices.com${item[1]}` })) } }
 
 export function PageJsonLd({ breadcrumb, service, faq }) { return <>{jsonLd(organisationSchema)}{jsonLd(websiteSchema)}{breadcrumb && jsonLd(breadcrumbSchema(breadcrumb))}{service && jsonLd({ '@context':'https://schema.org', '@graph':[
-  { '@type':'LegalService', '@id':'https://www.onlinenikahservices.com/#legalservice', name:service, url:'https://www.onlinenikahservices.com/', areaServed:'Worldwide', provider:{'@id':'https://www.onlinenikahservices.com/#organization'} },
+  { '@type':'Service', '@id':'https://www.onlinenikahservices.com/#legalservice', name:service, url:'https://www.onlinenikahservices.com/', areaServed:'Worldwide', provider:{'@id':'https://www.onlinenikahservices.com/#organization'} },
   { '@type':'WebPage', '@id':'https://www.onlinenikahservices.com/#webpage', url:'https://www.onlinenikahservices.com/', name:service, about:{'@id':'https://www.onlinenikahservices.com/#legalservice'} },
-  { '@type':'LocalBusiness', '@id':'https://www.onlinenikahservices.com/#localbusiness', name:'Online Nikah Services', url:'https://www.onlinenikahservices.com/', telephone:siteConfig.phone, areaServed:['Pakistan','United Kingdom','United States','Canada','United Arab Emirates','Saudi Arabia','Qatar'] }
 ] })}{faq && jsonLd({ '@context':'https://schema.org', '@type':'FAQPage', mainEntity:faq.map(x => ({ '@type':'Question', name:x[0], acceptedAnswer:{ '@type':'Answer', text:x[1] } }))})}</> }
 
 export function makeMetadata(title, description, path) { return { title, description, alternates:{canonical:path}, openGraph:{title, description, url:path, type:'website'} } }
